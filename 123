@@ -1,5 +1,3 @@
-
-
 -- Auto-generated load code confirmation
 local load_code = "fdghrsdg4235fdhhnfdhs354gs.lua"
 local success, result = pcall(function()
